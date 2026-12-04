@@ -33,8 +33,8 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="150em" src="https://github-readme-stats-anurag.vercel.app/api?username=PedroHBO&show_icons=true&theme=dark&count_private=true&hide=prs,issues"/>
-  <img height="150em" src="https://github-readme-stats-anurag.vercel.app/api/top-langs/?username=PedroHBO&layout=compact&theme=dark&hide=html,css"/>
+  <img height="150em" src="./profile/stats.svg"/>
+  <img height="150em" src="./profile/top-langs.svg"/>
 </div>
 
 ---
